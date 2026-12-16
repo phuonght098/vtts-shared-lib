@@ -1,18 +1,19 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
-
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+build/
+third_party/
+onnxruntime-linux-*/
+*.o
+*.so
+*.so.*
+*.a
+*.wav
+*.onnx
+*.onnx.json
+*.vtts
+src/test/test_g2p_p1
+src/test/test_golden_800
+src/test/test_golden_regional
+tests/pipeline/test_pip
+tests/pipeline/test_vtts_api
+tests/pipeline/test_bench
+tests/pipeline/test_onnx_wav
+tests/pipeline/test_pi4_verify

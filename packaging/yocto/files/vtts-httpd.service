@@ -1,0 +1,12 @@
+[Unit]
+Description=VTTS Vietnamese TTS HTTP Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/vtts-httpd /usr/share/vtts/vi_VN-vais1000-medium.vtts 8080 2
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

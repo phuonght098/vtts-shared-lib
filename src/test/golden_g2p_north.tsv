@@ -1,0 +1,1088 @@
+# golden G2P dialect=NORTH tone_scheme=1
+# syllable<TAB>phonemes
+a	aː T1
+á	aː T5
+à	aː T2
+ả	aː T3
+ã	aː T4
+ạ	aː T6
+an	aː n T1
+án	aː n T5
+àn	aː n T2
+ản	aː n T3
+ãn	aː n T4
+ạn	aː n T6
+ang	aː ŋ T1
+áng	aː ŋ T5
+àng	aː ŋ T2
+ảng	aː ŋ T3
+ãng	aː ŋ T4
+ạng	aː ŋ T6
+anh	aː ɲ T1
+ánh	aː ɲ T5
+ành	aː ɲ T2
+ảnh	aː ɲ T3
+ãnh	aː ɲ T4
+ạnh	aː ɲ T6
+ao	aː w T1
+áo	aː w T5
+ào	aː w T2
+ảo	aː w T3
+ão	aː w T4
+ạo	aː w T6
+au	aː w T1
+áu	aː w T5
+àu	aː w T2
+ảu	aː w T3
+ãu	aː w T4
+ạu	aː w T6
+ay	aː j T1
+áy	aː j T5
+ày	aː j T2
+ảy	aː j T3
+ãy	aː j T4
+ạy	aː j T6
+ba	b aː T1
+bá	b aː T5
+bà	b aː T2
+bả	b aː T3
+bã	b aː T4
+bạ	b aː T6
+ban	b aː n T1
+bán	b aː n T5
+bàn	b aː n T2
+bản	b aː n T3
+bạn	b aː n T6
+bang	b aː ŋ T1
+báng	b aː ŋ T5
+bàng	b aː ŋ T2
+bảng	b aː ŋ T3
+bãng	b aː ŋ T4
+bạng	b aː ŋ T6
+bao	b aː w T1
+báo	b aː w T5
+bào	b aː w T2
+bảo	b aː w T3
+bão	b aː w T4
+bạo	b aː w T6
+bay	b aː j T1
+báy	b aː j T5
+bày	b aː j T2
+bảy	b aː j T3
+bãy	b aː j T4
+bạy	b aː j T6
+be	b ɛ T1
+bé	b ɛ T5
+bè	b ɛ T2
+bẻ	b ɛ T3
+bẽ	b ɛ T4
+bẹ	b ɛ T6
+ben	b ɛ n T1
+bén	b ɛ n T5
+bèn	b ɛ n T2
+bẩn	b ə n T3
+bẽn	b ɛ n T4
+bẹn	b ɛ n T6
+bi	b i T1
+bí	b i T5
+bì	b i T2
+bỉ	b i T3
+bĩ	b i T4
+bị	b i T6
+bia	b iə T1
+bía	b iə T5
+bìa	b iə T2
+bỉa	b iə T3
+bĩa	b iə T4
+bịa	b iə T6
+bich	b i c T5
+bích	b i c T5
+bịch	b i c T6
+bin	b i n T1
+bo	b ɔ T1
+bó	b ɔ T5
+bò	b ɔ T2
+bỏ	b ɔ T3
+bõ	b ɔ T4
+bom	b ɔ m T1
+bóm	b ɔ m T5
+bồm	b o m T2
+bổm	b o m T3
+bõm	b ɔ m T4
+bộm	b o m T6
+bon	b ɔ n T1
+bón	b ɔ n T5
+bòn	b ɔ n T2
+bổn	b o n T3
+bõn	b ɔ n T4
+bong	b ɔ ŋ T1
+bóng	b ɔ ŋ T5
+bòng	b ɔ ŋ T2
+bổng	b o ŋ T3
+bõng	b ɔ ŋ T4
+bô	b o T1
+bố	b o T5
+bồ	b o T2
+bổ	b o T3
+bỗ	b o T4
+bộ	b o T6
+bôi	b o j T1
+bối	b o j T5
+bồi	b o j T2
+bổi	b o j T3
+bỗi	b o j T4
+bội	b o j T6
+bơm	b əː m T1
+bớm	b əː m T5
+bờm	b əː m T2
+bởm	b əː m T3
+bỡm	b əː m T4
+bợm	b əː m T6
+bơ	b əː T1
+bớ	b əː T5
+bờ	b əː T2
+bở	b əː T3
+bỡ	b əː T4
+bợ	b əː T6
+bu	b u T1
+bú	b u T5
+bù	b u T2
+bủ	b u T3
+bũ	b u T4
+bụ	b u T6
+bua	b w aː T1
+búa	b w aː T5
+bùa	b w aː T2
+bủa	b w aː T3
+bũa	b w aː T4
+bụa	b w aː T6
+búc	b u k T5
+bục	b u k T6
+bun	b u n T1
+bún	b u n T5
+bùn	b u n T2
+bũn	b u n T4
+bụn	b u n T6
+bung	b u ŋ T1
+búng	b u ŋ T5
+bùng	b u ŋ T2
+bư	b ɨ T1
+bứ	b ɨ T5
+bừ	b ɨ T2
+bử	b ɨ T3
+bữ	b ɨ T4
+bự	b ɨ T6
+bưa	b ɨə T1
+bứa	b ɨə T5
+bừa	b ɨə T2
+bửa	b ɨə T3
+bữa	b ɨə T4
+bựa	b ɨə T6
+bức	b ɨ k T5
+bực	b ɨ k T6
+bưng	b ɨ ŋ T1
+bứng	b ɨ ŋ T5
+bừng	b ɨ ŋ T2
+bửng	b ɨ ŋ T3
+bững	b ɨ ŋ T4
+bựng	b ɨ ŋ T6
+bước	b ɨə k T5
+ca	k aː T1
+cá	k aː T5
+cà	k aː T2
+cả	k aː T3
+cã	k aː T4
+cạ	k aː T6
+cac	k aː k T5
+các	k aː k T5
+cạc	k aː k T6
+cam	k aː m T1
+cám	k aː m T5
+càm	k aː m T2
+cảm	k aː m T3
+cãm	k aː m T4
+cạm	k aː m T6
+can	k aː n T1
+cán	k aː n T5
+càn	k aː n T2
+cản	k aː n T3
+cãn	k aː n T4
+cạn	k aː n T6
+cang	k aː ŋ T1
+cáng	k aː ŋ T5
+càng	k aː ŋ T2
+cảng	k aː ŋ T3
+cãng	k aː ŋ T4
+cạng	k aː ŋ T6
+cao	k aː w T1
+cáo	k aː w T5
+cào	k aː w T2
+cảo	k aː w T3
+cão	k aː w T4
+cạo	k aː w T6
+cau	k aː w T1
+cáu	k aː w T5
+càu	k aː w T2
+cẩu	k ə w T3
+cãu	k aː w T4
+cạu	k aː w T6
+cay	k aː j T1
+cáy	k aː j T5
+cày	k aː j T2
+cảy	k aː j T3
+cãy	k aː j T4
+cạy	k aː j T6
+căm	k a m T1
+cắm	k a m T5
+cằm	k a m T2
+cẳm	k a m T3
+cẵm	k a m T4
+cặm	k a m T6
+căn	k a n T1
+cắn	k a n T5
+cằn	k a n T2
+cẳn	k a n T3
+cẵn	k a n T4
+cặn	k a n T6
+căng	k a ŋ T1
+cắng	k a ŋ T5
+cằng	k a ŋ T2
+cẳng	k a ŋ T3
+cẵng	k a ŋ T4
+cặng	k a ŋ T6
+cấp	k ə p T5
+cất	k ə t T5
+câu	k ə w T1
+cây	k ə j T1
+cha	c aː T1
+chá	c aː T5
+chà	c aː T2
+chả	c aː T3
+chã	c aː T4
+chạ	c aː T6
+chai	c aː j T1
+chái	c aː j T5
+chài	c aː j T2
+chải	c aː j T3
+chãi	c aː j T4
+chại	c aː j T6
+cham	c aː m T1
+chám	c aː m T5
+chàm	c aː m T2
+chảm	c aː m T3
+chãm	c aː m T4
+chạm	c aː m T6
+chan	c aː n T1
+chán	c aː n T5
+chàn	c aː n T2
+chản	c aː n T3
+chãn	c aː n T4
+chạn	c aː n T6
+chang	c aː ŋ T1
+cháng	c aː ŋ T5
+chàng	c aː ŋ T2
+chẳng	c a ŋ T3
+chãng	c aː ŋ T4
+chạng	c aː ŋ T6
+chao	c aː w T1
+cháo	c aː w T5
+chào	c aː w T2
+chảo	c aː w T3
+chão	c aː w T4
+chạo	c aː w T6
+chau	c aː w T1
+cháu	c aː w T5
+chàu	c aː w T2
+chảu	c aː w T3
+chãu	c aː w T4
+chạu	c aː w T6
+chay	c aː j T1
+cháy	c aː j T5
+chày	c aː j T2
+chảy	c aː j T3
+chãy	c aː j T4
+chạy	c aː j T6
+chăm	c a m T1
+chắm	c a m T5
+chằm	c a m T2
+chẳm	c a m T3
+chẵm	c a m T4
+chặm	c a m T6
+chăn	c a n T1
+chắn	c a n T5
+chằn	c a n T2
+chẳn	c a n T3
+chẵn	c a n T4
+chặn	c a n T6
+chăng	c a ŋ T1
+chắng	c a ŋ T5
+chằng	c a ŋ T2
+chẵng	c a ŋ T4
+chặng	c a ŋ T6
+chấp	c ə p T5
+chất	c ə t T5
+châu	c ə w T1
+chây	c ə j T1
+che	c ɛ T1
+ché	c ɛ T5
+chè	c ɛ T2
+chẻ	c ɛ T3
+chẽ	c ɛ T4
+chẹ	c ɛ T6
+chem	c ɛ m T1
+chém	c ɛ m T5
+chèm	c ɛ m T2
+chẻm	c ɛ m T3
+chẽm	c ɛ m T4
+chẹm	c ɛ m T6
+chen	c ɛ n T1
+chén	c ɛ n T5
+chèn	c ɛ n T2
+chẻn	c ɛ n T3
+chẽn	c ɛ n T4
+chẹn	c ɛ n T6
+cheng	c ɛ ŋ T1
+chéng	c ɛ ŋ T5
+chèng	c ɛ ŋ T2
+chẻng	c ɛ ŋ T3
+chẽng	c ɛ ŋ T4
+chẹng	c ɛ ŋ T6
+chê	c e T1
+chế	c e T5
+chễ	c e T4
+chệ	c e T6
+chêm	c e m T1
+chếm	c e m T5
+chềm	c e m T2
+chểm	c e m T3
+chễm	c e m T4
+chệm	c e m T6
+chên	c e n T1
+chến	c e n T5
+chền	c e n T2
+chển	c e n T3
+chễn	c e n T4
+chện	c e n T6
+chênh	c e ɲ T1
+chếnh	c e ɲ T5
+chềnh	c e ɲ T2
+chệnh	c e ɲ T6
+chi	c i T1
+chí	c i T5
+chì	c i T2
+chỉ	c i T3
+chĩ	c i T4
+chị	c i T6
+chia	c iə T1
+chía	c iə T5
+chìa	c iə T2
+chĩa	c iə T4
+chim	c i m T1
+chím	c i m T5
+chìm	c i m T2
+chỉm	c i m T3
+chĩm	c i m T4
+chin	c i n T1
+chín	c i n T5
+chìn	c i n T2
+chỉn	c i n T3
+chĩnh	c i ɲ T4
+chịnh	c i ɲ T6
+chinh	c i ɲ T1
+chính	c i ɲ T5
+trình	c i ɲ T2
+chỉnh	c i ɲ T3
+chíp	c i p T5
+chít	c i t T5
+cho	c ɔ T1
+chó	c ɔ T5
+chò	c ɔ T2
+chỗ	c o T4
+chõ	c ɔ T4
+choa	c w aː T1
+choai	c w aː j T1
+choái	c w aː j T5
+choài	c w aː j T2
+choải	c w aː j T3
+choãi	c w aː j T4
+choại	c w aː j T6
+choan	c w aː n T1
+choán	c w aː n T5
+choàn	c w aː n T2
+choản	c w aː n T3
+choãn	c w aː n T4
+choạn	c w aː n T6
+choang	c w aː ŋ T1
+choáng	c w aː ŋ T5
+choàng	c w aː ŋ T2
+choảng	c w aː ŋ T3
+choãng	c w aː ŋ T4
+choạng	c w aː ŋ T6
+choe	c w ɛ T1
+chói	c ɔ j T5
+chòe	c w ɛ T2
+chỏe	c w ɛ T3
+chõe	c w ɛ T4
+choi	c ɔ j T1
+chòi	c ɔ j T2
+chỏi	c ɔ j T3
+chõi	c ɔ j T4
+chom	c ɔ m T1
+chóm	c ɔ m T5
+chòm	c ɔ m T2
+chỏm	c ɔ m T3
+chõm	c ɔ m T4
+chon	c ɔ n T1
+chón	c ɔ n T5
+chòn	c ɔ n T2
+chong	c ɔ ŋ T1
+chóng	c ɔ ŋ T5
+chòng	c ɔ ŋ T2
+chồng	c o ŋ T2
+chõng	c ɔ ŋ T4
+chô	c o T1
+chố	c o T5
+chồ	c o T2
+chổ	c o T3
+chộ	c o T6
+chôm	c o m T1
+chốm	c o m T5
+chồm	c o m T2
+chổm	c o m T3
+chỗm	c o m T4
+chộm	c o m T6
+chôn	c o n T1
+chốn	c o n T5
+chồn	c o n T2
+chổn	c o n T3
+chỗn	c o n T4
+chộn	c o n T6
+chông	c o ŋ T1
+chống	c o ŋ T5
+chớp	c əː p T5
+chột	c o t T6
+chơ	c əː T1
+chớ	c əː T5
+chờ	c əː T2
+chở	c əː T3
+chỡ	c əː T4
+chợ	c əː T6
+chơi	c əː j T1
+chơm	c əː m T1
+chớm	c əː m T5
+chờm	c əː m T2
+chởm	c əː m T3
+chỡm	c əː m T4
+chợm	c əː m T6
+chơn	c əː n T1
+chớn	c əː n T5
+chờn	c əː n T2
+chởn	c əː n T3
+chỡn	c əː n T4
+chợn	c əː n T6
+chu	c u T1
+chú	c u T5
+chù	c u T2
+chủ	c u T3
+chũ	c u T4
+trụ	c u T6
+chua	c w aː T1
+chúa	c w aː T5
+chùa	c w aː T2
+chửa	c ɨə T3
+chũa	c w aː T4
+chụa	c w aː T6
+chuẩn	c w ə n T3
+chúc	c u k T5
+chui	c u j T1
+chúi	c u j T5
+chùi	c u j T2
+chủi	c u j T3
+chũi	c u j T4
+chụi	c u j T6
+chum	c u m T1
+chúm	c u m T5
+chùm	c u m T2
+chủm	c u m T3
+chũm	c u m T4
+chụm	c u m T6
+chun	c u n T1
+chún	c u n T5
+chùn	c u n T2
+chung	c u ŋ T1
+chúng	c u ŋ T5
+chùng	c u ŋ T2
+chủng	c u ŋ T3
+chup	c u p T5
+chúp	c u p T5
+chụp	c u p T6
+chut	c u t T5
+chút	c u t T5
+chụt	c u t T6
+chuy	c w i T1
+chuyên	c w iə n T1
+chuyển	c w iə n T3
+chư	c ɨ T1
+chứ	c ɨ T5
+trừ	c ɨ T2
+chữ	c ɨ T4
+chự	c ɨ T6
+chưa	c ɨə T1
+chức	c ɨ k T5
+chưng	c ɨ ŋ T1
+chước	c ɨə k T5
+chừ	c ɨ T2
+co	k ɔ T1
+có	k ɔ T5
+cò	k ɔ T2
+cỏ	k ɔ T3
+cõ	k ɔ T4
+coa	k w aː T1
+coi	k ɔ j T1
+cói	k ɔ j T5
+còi	k ɔ j T2
+cỏi	k ɔ j T3
+cõi	k ɔ j T4
+com	k ɔ m T1
+cóm	k ɔ m T5
+còm	k ɔ m T2
+cỏm	k ɔ m T3
+cõm	k ɔ m T4
+con	k ɔ n T1
+cón	k ɔ n T5
+còn	k ɔ n T2
+cong	k ɔ ŋ T1
+cóng	k ɔ ŋ T5
+còng	k ɔ ŋ T2
+cỏng	k ɔ ŋ T3
+cõng	k ɔ ŋ T4
+cô	k o T1
+cố	k o T5
+cồ	k o T2
+cổ	k o T3
+cỗ	k o T4
+cộ	k o T6
+côi	k o j T1
+cối	k o j T5
+cồi	k o j T2
+cổi	k o j T3
+cỗi	k o j T4
+cội	k o j T6
+côm	k o m T1
+cốm	k o m T5
+cồm	k o m T2
+cộm	k o m T6
+côn	k o n T1
+cốn	k o n T5
+cồn	k o n T2
+cổn	k o n T3
+cỗn	k o n T4
+cộn	k o n T6
+công	k o ŋ T1
+cộp	k o p T6
+cốt	k o t T5
+cơ	k əː T1
+cơi	k əː j T1
+cơm	k əː m T1
+cơn	k əː n T1
+cu	k u T1
+cú	k u T5
+cù	k u T2
+củ	k u T3
+cũ	k u T4
+cụ	k u T6
+cua	k w aː T1
+cúa	k w aː T5
+cùa	k w aː T2
+của	k w aː T3
+cũa	k w aː T4
+cụa	k w aː T6
+cúc	k u k T5
+cui	k u j T1
+cúi	k u j T5
+cùi	k u j T2
+củi	k u j T3
+cũi	k u j T4
+cụi	k u j T6
+cum	k u m T1
+cúm	k u m T5
+cùm	k u m T2
+củm	k u m T3
+cũm	k u m T4
+cụm	k u m T6
+cun	k u n T1
+cún	k u n T5
+cùn	k u n T2
+củn	k u n T3
+cũn	k u n T4
+cụn	k u n T6
+cung	k u ŋ T1
+cúng	k u ŋ T5
+cùng	k u ŋ T2
+củng	k u ŋ T3
+cũng	k u ŋ T4
+dụng	z u ŋ T6
+cúp	k u p T5
+cút	k u t T5
+cư	k ɨ T1
+cưa	k ɨə T1
+cửa	k ɨə T3
+cức	k ɨ k T5
+cưng	k ɨ ŋ T1
+cước	k ɨə k T5
+cừ	k ɨ T2
+cử	k ɨ T3
+cữ	k ɨ T4
+cự	k ɨ T6
+da	z aː T1
+đa	d aː T1
+đá	d aː T5
+đà	d aː T2
+đả	d aː T3
+đã	d aː T4
+đạ	d aː T6
+đan	d aː n T1
+đang	d aː ŋ T1
+đanh	d aː ɲ T1
+đao	d aː w T1
+đau	d aː w T1
+đay	d aː j T1
+đăm	d a m T1
+đăng	d a ŋ T1
+đắp	d a p T5
+đắt	d a t T5
+đâu	d ə w T1
+đây	d ə j T1
+đe	d ɛ T1
+đen	d ɛ n T1
+đeo	d ɛ w T1
+đê	d e T1
+đề	d e T2
+đêm	d e m T1
+đến	d e n T5
+đênh	d e ɲ T1
+đi	d i T1
+đia	d iə T1
+đích	d i c T5
+điểm	d iə m T3
+điên	d iə n T1
+điện	d iə n T6
+điều	d iə w T2
+đinh	d i ɲ T1
+định	d i ɲ T6
+đo	d ɔ T1
+đoàn	d w aː n T2
+đoảng	d w aː ŋ T3
+đoi	d ɔ j T1
+doi	z ɔ j T1
+đom	d ɔ m T1
+đon	d ɔ n T1
+đong	d ɔ ŋ T1
+đô	d o T1
+đôi	d o j T1
+đốn	d o n T5
+đông	d o ŋ T1
+đống	d o ŋ T5
+độp	d o p T6
+đột	d o t T6
+đơ	d əː T1
+đời	d əː j T2
+đơm	d əː m T1
+đơn	d əː n T1
+đu	d u T1
+đua	d w aː T1
+đúc	d u k T5
+đui	d u j T1
+đum	d u m T1
+đun	d u n T1
+đúng	d u ŋ T5
+đúp	d u p T5
+đút	d u t T5
+đư	d ɨ T1
+đưa	d ɨə T1
+đức	d ɨ k T5
+đưng	d ɨ ŋ T1
+được	d ɨə k T6
+đừ	d ɨ T2
+e	ɛ T1
+em	ɛ m T1
+en	ɛ n T1
+eng	ɛ ŋ T1
+eo	ɛ w T1
+ê	e T1
+êm	e m T1
+ên	e n T1
+ênh	e ɲ T1
+ga	ɣ aː T1
+gá	ɣ aː T5
+gà	ɣ aː T2
+gả	ɣ aː T3
+gã	ɣ aː T4
+gạ	ɣ aː T6
+gai	ɣ aː j T1
+gan	ɣ aː n T1
+gang	ɣ aː ŋ T1
+gao	ɣ aː w T1
+gay	ɣ aː j T1
+găm	ɣ a m T1
+gằn	ɣ a n T2
+gắng	ɣ a ŋ T5
+gấp	ɣ ə p T5
+gắt	ɣ a t T5
+gâu	ɣ ə w T1
+gây	ɣ ə j T1
+ghe	ɣ ɛ T1
+ghé	ɣ ɛ T5
+ghè	ɣ ɛ T2
+ghẻ	ɣ ɛ T3
+ghẽ	ɣ ɛ T4
+ghẹ	ɣ ɛ T6
+ghen	ɣ ɛ n T1
+ghê	ɣ e T1
+ghế	ɣ e T5
+ghề	ɣ e T2
+ghệ	ɣ e T6
+ghi	ɣ i T1
+ghiền	ɣ iə n T2
+ghim	ɣ i m T1
+ghín	ɣ i n T5
+go	ɣ ɔ T1
+goa	ɣ w aː T1
+goi	ɣ ɔ j T1
+gom	ɣ ɔ m T1
+gon	ɣ ɔ n T1
+gong	ɣ ɔ ŋ T1
+gô	ɣ o T1
+gôi	ɣ o j T1
+gôm	ɣ o m T1
+gôn	ɣ o n T1
+gông	ɣ o ŋ T1
+gơ	ɣ əː T1
+gơi	ɣ əː j T1
+gơm	ɣ əː m T1
+gơn	ɣ əː n T1
+gu	ɣ u T1
+gua	ɣ w aː T1
+gúc	ɣ u k T5
+gui	ɣ u j T1
+gum	ɣ u m T1
+gun	ɣ u n T1
+gung	ɣ u ŋ T1
+gư	ɣ ɨ T1
+gưa	ɣ ɨə T1
+gức	ɣ ɨ k T5
+gưng	ɣ ɨ ŋ T1
+gước	ɣ ɨə k T5
+ha	h aː T1
+há	h aː T5
+hà	h aː T2
+hả	h aː T3
+hã	h aː T4
+hạ	h aː T6
+hai	h aː j T1
+ham	h aː m T1
+han	h aː n T1
+hang	h aː ŋ T1
+hao	h aː w T1
+hau	h aː w T1
+hay	h aː j T1
+hăm	h a m T1
+hằn	h a n T2
+hắng	h a ŋ T5
+hấp	h ə p T5
+hắt	h a t T5
+hâu	h ə w T1
+hầu	h ə w T2
+hây	h ə j T1
+he	h ɛ T1
+hem	h ɛ m T1
+hen	h ɛ n T1
+heo	h ɛ w T1
+hê	h e T1
+hêm	h e m T1
+trà	c aː T2
+tráng	c aː ŋ T5
+trắng	c a ŋ T5
+trong	c ɔ ŋ T1
+trống	c o ŋ T5
+trước	c ɨə k T5
+tra	c aː T1
+trá	c aː T5
+trả	c aː T3
+trã	c aː T4
+trạ	c aː T6
+trai	c aː j T1
+trái	c aː j T5
+trải	c aː j T3
+tro	c ɔ T1
+tró	c ɔ T5
+trò	c ɔ T2
+trở	c əː T3
+trọ	#ERR -5
+tru	c u T1
+trú	c u T5
+trù	c u T2
+trữ	c ɨ T4
+trư	c ɨ T1
+sa	s aː T1
+sá	s aː T5
+sà	s aː T2
+sả	s aː T3
+sã	s aː T4
+sạ	s aː T6
+sai	s aː j T1
+sái	s aː j T5
+sài	s aː j T2
+sải	s aː j T3
+sang	s aː ŋ T1
+sáng	s aː ŋ T5
+sàng	s aː ŋ T2
+sẵn	s a n T4
+sao	s aː w T1
+sáo	s aː w T5
+sào	s aː w T2
+sau	s aː w T1
+sáu	s aː w T5
+sấu	s ə w T5
+se	s ɛ T1
+sé	s ɛ T5
+sè	s ɛ T2
+sẻ	s ɛ T3
+si	s i T1
+sí	s i T5
+sì	s i T2
+so	s ɔ T1
+só	s ɔ T5
+sò	s ɔ T2
+sổ	s o T3
+su	s u T1
+sú	s u T5
+sù	s u T2
+sư	s ɨ T1
+sử	s ɨ T3
+xa	s aː T1
+xá	s aː T5
+xà	s aː T2
+xả	s aː T3
+xã	s aː T4
+xạ	s aː T6
+xai	s aː j T1
+xái	s aː j T5
+xài	s aː j T2
+xang	s aː ŋ T1
+xáng	s aː ŋ T5
+xàng	s aː ŋ T2
+xao	s aː w T1
+xáo	s aː w T5
+xào	s aː w T2
+xay	s aː j T1
+xáy	s aː j T5
+xày	s aː j T2
+xe	s ɛ T1
+xé	s ɛ T5
+xè	s ɛ T2
+xi	s i T1
+xí	s i T5
+xì	s i T2
+xo	s ɔ T1
+xó	s ɔ T5
+xò	s ɔ T2
+xu	s u T1
+xú	s u T5
+xù	s u T2
+xư	s ɨ T1
+xử	s ɨ T3
+ra	z aː T1
+rá	z aː T5
+rà	z aː T2
+rả	z aː T3
+rã	z aː T4
+rạ	z aː T6
+rai	z aː j T1
+rái	z aː j T5
+rài	z aː j T2
+rang	z aː ŋ T1
+ráng	z aː ŋ T5
+ràng	z aː ŋ T2
+rao	z aː w T1
+ráo	z aː w T5
+rào	z aː w T2
+re	z ɛ T1
+ré	z ɛ T5
+rè	z ɛ T2
+ri	z i T1
+rí	z i T5
+rì	z i T2
+ro	z ɔ T1
+ró	z ɔ T5
+rò	z ɔ T2
+ru	z u T1
+rú	z u T5
+rù	z u T2
+rư	z ɨ T1
+rừ	z ɨ T2
+dá	z aː T5
+dà	z aː T2
+dả	z aː T3
+dã	z aː T4
+dạ	z aː T6
+dai	z aː j T1
+dái	z aː j T5
+dài	z aː j T2
+dang	z aː ŋ T1
+dáng	z aː ŋ T5
+dàng	z aː ŋ T2
+dao	z aː w T1
+dáo	z aː w T5
+dào	z aː w T2
+de	z ɛ T1
+dé	z ɛ T5
+dè	z ɛ T2
+di	z i T1
+dí	z i T5
+dì	z i T2
+do	z ɔ T1
+dó	z ɔ T5
+dò	z ɔ T2
+du	z u T1
+dú	z u T5
+dù	z u T2
+dư	z ɨ T1
+từ	t ɨ T2
+giá	z aː T5
+già	z aː T2
+giả	z aː T3
+giã	z aː T4
+giai	z aː j T1
+giải	z aː j T3
+gian	z aː n T1
+gián	z aː n T5
+giàn	z aː n T2
+giao	z aː w T1
+giáo	z aː w T5
+gieo	z ɛ w T1
+gió	z ɔ T5
+giu	z u T1
+giữ	z ɨ T4
+va	v aː T1
+vá	v aː T5
+và	v aː T2
+vả	v aː T3
+vã	v aː T4
+vạ	v aː T6
+vai	v aː j T1
+vái	v aː j T5
+vài	v aː j T2
+vang	v aː ŋ T1
+váng	v aː ŋ T5
+vàng	v aː ŋ T2
+vao	v aː w T1
+vào	v aː w T2
+ve	v ɛ T1
+vé	v ɛ T5
+vè	v ɛ T2
+vi	v i T1
+ví	v i T5
+vì	v i T2
+vo	v ɔ T1
+vó	v ɔ T5
+vò	v ɔ T2
+vu	v u T1
+vú	v u T5
+vù	v u T2
+vư	v ɨ T1
+bằng	b a ŋ T2
+bệnh	b e ɲ T6
+biết	b iə t T5
+bốn	b o n T5
+bụng	b u ŋ T6
+cánh	k aː ɲ T5
+chuyện	c w iə n T6
+đạt	d aː t T6
+đất	d ə t T5
+gần	ɣ ə n T2
+gạo	ɣ aː w T6
+hết	h e t T5
+học	#ERR -5
+không	x o ŋ T1
+làm	l aː m T2
+lên	l e n T1
+mắt	m a t T5
+mệt	m e t T6
+mình	m i ɲ T2
+mướn	m ɨə n T5
+năm	n a m T1
+nặng	n a ŋ T6
+nói	n ɔ j T5
+nước	n ɨə k T5
+phải	f aː j T3
+quá	kʷ aː T5
+rất	z ə t T5
+rồi	z o j T2
+sẽ	s ɛ T4
+số	s o T5
+sông	s o ŋ T1
+thật	tʰ ə t T6
+thế	tʰ e T5
+thích	tʰ i c T5
+thương	tʰ ɨə ŋ T1
+tiền	t iə n T2
+trời	c əː j T2
+trường	c ɨə ŋ T2
+vẫn	v ə n T4
+về	v e T2
+việc	v iə k T6
+với	v əː j T5
+xuống	s uə ŋ T5
+ăn	a n T1
+ông	o ŋ T1
+tôi	t o j T1
+tại	t aː j T6
+ngoài	ŋ w aː j T2
+giữa	z ɨə T4
+dưới	z ɨə j T5
+trên	c e n T1
+đó	d ɔ T5
+kia	k iə T1
+này	n aː j T2
+nọ	#ERR -5
+ấy	ə j T5
+thôi	tʰ o j T1
+qua	kʷ aː T1
+lại	l aː j T6
+đừng	d ɨ ŋ T2
+hãy	h aː j T4
+nên	n e n T1
+cần	k ə n T2
+muốn	m uə n T5
+yêu	iə w T1
+ghét	ɣ ɛ t T5
+hiểu	h iə w T3
+nhớ	ɲ əː T5
+quên	kʷ e n T1
+thấy	tʰ ə j T5
+nghe	ŋ ɛ T1
+hỏi	h ɔ j T3
+lời	l əː j T2
+người	ŋ ɨə j T2
+bác	b aː k T5
+nhà	ɲ aː T2
+đường	d ɨə ŋ T2
+phố	f o T5
+lớp	l əː p T5
+sách	s aː c T5
+vở	v əː T3
+bút	b u t T5
+mực	m ɨ k T6
+phở	f əː T3
+sữa	s ɨə T4
+bánh	b aː ɲ T5
+kẹo	k ɛ w T6
+hoa	h w aː T1
+lá	l aː T5
+quả	kʷ aː T3
+rau	z aː w T1
+thịt	tʰ i t T6
+tôm	t o m T1
+trâu	c ə w T1
+mèo	m ɛ w T2
